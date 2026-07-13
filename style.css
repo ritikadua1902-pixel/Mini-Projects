@@ -1,0 +1,109 @@
+#mainHeading{
+    text-align: center;
+    margin:20px;
+}
+.productGroup{
+    display:flex;
+    padding:10px;
+}
+.card{
+    background-color: beige;
+    padding: 20px;
+    border-radius: 4px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.04);
+}
+
+table{
+    width:100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+th,td{
+    padding:12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+th{
+    background-color: #fef9fa;
+    color: #555;
+
+}
+
+h2{
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+    color:rgb(56, 52, 52);
+    padding-bottom:8px;
+    
+}
+.deleteBtn{
+    background-color: none;
+    border:none;
+    cursor:pointer;
+    font-size:0.8rem;
+    padding:6px;
+    border-radius:4px;
+    transition:background-color 0.2s ease,transform 0.1s ease;
+}
+
+.deleteBtn:hover{
+    background-color:#ffeebb;
+}
+.deleteBtn:active{
+    transform:scale(0.95);
+}
+.cartItems{
+    height:200px;
+    overflow-y:auto;
+    scrollbar-width: thin;
+}
+
+.billsummary div{
+    padding:10px 0;
+    border-bottom:1px solid black;
+}
+
+.productGroup{
+    gap:15px;
+    align-items:flex-end;
+}
+
+input{
+    padding:8px;
+    border:1px solid #bbb;
+    border-radius:5px;
+}
+
+button{
+    transition:0.2s ease;
+}
+
+button:hover{
+    transform:translateY(-1px);
+}
+
+.card{
+    margin-bottom:20px;
+}
+
+table{
+    border-radius:5px;
+    overflow:hidden;
+}
+
+tr:hover{
+    background:#fafafa;
+}
+
+.billsummary div{
+    font-size:16px;
+}
+
+#invoicedetails table{
+    margin-top:15px;
+}
+
+#invoicedetails h3{
+    margin:10px;
+    text-align:left;
+}

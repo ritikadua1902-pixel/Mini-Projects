@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>POS Billing System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 id="mainHeading">Retail Billing System</h1>
+    <div class="container">
+        <div class="card">
+            <h2>Add to Cart</h2>
+            <div class="productGroup">
+                <div>
+                    <label for="productFilter">Product Filter</label>
+                    <input type="text" id="productFilter"name="productFilter" placeholder="Enter product id:" required>
+                </div>
+                <div>
+                    <label for="productPrice">Product Price</label>
+                    <input type="number" id="productPrice"name="productPrice">
+                </div>
+                <div>
+                    <label for="productQuantity">Product Quantity</label>
+                    <input type="text" id="productQuantity"name="productQuantity">
+                </div>
+                <button id="addToCart">Add To Cart</button>
+                </div>
+                <h2>Cart Items</h2>
+                <div class="cartItems">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Product-Description</th>
+                                <th>Product Price</th>
+                                <th>Product Quantity</th>
+                                <th>Total</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tbody">
+
+                        </tbody>
+                    </table>
+            </div>
+            <div class="card">
+                <h2>Bill Summary</h2>
+                <div class="billsummary">
+                    <div class="totalitems">Total Items: <span id="totalitems">0</span></div>
+                    <div class="subtotal">Sub Total: ₹<span id="subtotal">0.00</span></div>
+                    <div class="gst">GST: ₹<span id="gst">0.00</span></div>
+                    <div class="grandtotal">Grand Total: ₹<span id="grandtotal">0</span></div>
+                </div>
+            </div>
+            <div class="invoice">
+                <button id="invoicebutton">Invoice</button>
+                <div id="invoicedetails"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
